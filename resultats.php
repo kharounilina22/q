@@ -1,8 +1,6 @@
 <?php
-// ============================================================
 //  PAGE RÉSULTATS — resultats.php
 //  Affiche le score et la correction détaillée après un QCM
-// ============================================================
 session_start();
 include('config/db.php');
 
