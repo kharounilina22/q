@@ -39,7 +39,11 @@ if (isset($_POST['soumettre'])) {
             $bonne = (int)$req_bonne->fetchColumn();
 
             // Vérifier si la réponse est correcte
-            $est_correcte = ($rep_user === $bonne) ? 1 : 0;
+           if ($rep_user === $bonne) {
+           $est_correcte = 1;
+           } else {
+           $est_correcte = 0;
+              }
             if ($est_correcte) $score++;
 
             // Enregistrer la réponse de l'utilisateur
@@ -315,7 +319,7 @@ function updateTimer() {
 updateTimer();
 setInterval(updateTimer, 1000);
 
-// ===== ANTI-TRICHE : Détection de changement d'onglet =====
+//  ANTI-TRICHE : Détection de changement d'onglet 
 document.addEventListener('visibilitychange', function() {
     if (document.hidden) {
         // L'étudiant a changé d'onglet !

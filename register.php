@@ -1,7 +1,6 @@
 <?php
-// ============================================================
+
 //  PAGE D'INSCRIPTION — register.php
-// ============================================================
 session_start();
 include('config/db.php');
 
@@ -22,8 +21,8 @@ if (isset($_POST['register'])) {
     $confirm  = $_POST['confirm'];
 
     // Vérifications
-    if (strlen($password) < 6) {
-        $error = "Le mot de passe doit contenir au moins 6 caractères.";
+    if (strlen($password) < 8) {
+        $error = "Le mot de passe doit contenir au moins 8 caractères.";
     } elseif ($password !== $confirm) {
         $error = "Les mots de passe ne correspondent pas.";
     } else {
