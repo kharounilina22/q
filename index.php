@@ -21,7 +21,7 @@ $nb_tentatives = $pdo->query("SELECT COUNT(*) FROM attempts WHERE statut = 'term
             <span style="color: #93c5fd;">avec rigueur</span>
         </h1>
         <p style="font-size: 1.1rem; opacity: .9; max-width: 580px; margin: 0 auto 32px;">
-            QuizLicence2 est votre plateforme d'entraînement pour l'informatique L1.
+            QuizBachelor3 est votre plateforme d'entraînement pour l'informatique B2.
             Des QCM chronométrés avec correction immédiate.
         </p>
 
