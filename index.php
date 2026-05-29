@@ -1,6 +1,4 @@
 <?php
-
-//  PAGE D'ACCUEIL — index.php
 //  Affiche les statistiques et les boutons de navigation
 
 session_start();

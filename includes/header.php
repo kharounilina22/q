@@ -86,7 +86,7 @@ $est_admin    = isset($_SESSION['role']) && $_SESSION['role'] === 'admin';
 <nav class="navbar navbar-expand-lg sticky-top mb-4">
     <div class="container">
 
-        <!-- Logo / Nom du site -->
+        <!--  Nom du site -->
         <a class="navbar-brand" href="index.php">
             <i class="bi bi-book-half me-2"></i>QuizBachelor3
         </a>
@@ -158,4 +158,4 @@ $est_admin    = isset($_SESSION['role']) && $_SESSION['role'] === 'admin';
     </div>
 </nav>
 
-<!-- Le contenu de la page commence ici -->
+
